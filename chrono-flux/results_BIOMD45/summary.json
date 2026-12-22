@@ -1,0 +1,11 @@
+{
+  "model": "BIOMD0000000045",
+  "species": "[Z]",
+  "period_h": 23.899999999999977,
+  "amplitude": 0.6801826334499921,
+  "sobol_n": 64,
+  "diel_points": 48,
+  "mean_growth_rate": 0.17473475615067824,
+  "min_growth_rate": 0.14060353596759137,
+  "max_growth_rate": 0.8739215069670264
+}
