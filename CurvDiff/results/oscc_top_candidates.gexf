@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-24">
+    <creator>NetworkX 3.3</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="1" title="ricciCurvature" type="float" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="ricciCurvature" type="float" />
+    </attributes>
+    <nodes>
+      <node id="ENSG00000139800" label="ENSG00000139800">
+        <attvalues>
+          <attvalue for="0" value="0.20923363808320566" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000229876" label="ENSG00000229876">
+        <attvalues>
+          <attvalue for="0" value="-0.12313301829638326" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000126337" label="ENSG00000126337">
+        <attvalues>
+          <attvalue for="0" value="-0.13019888159977766" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000166670" label="ENSG00000166670">
+        <attvalues>
+          <attvalue for="0" value="-0.39563455802546227" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000187957" label="ENSG00000187957">
+        <attvalues>
+          <attvalue for="0" value="-0.15518568259164708" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000185156" label="ENSG00000185156">
+        <attvalues>
+          <attvalue for="0" value="-0.24638071465117986" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000170421" label="ENSG00000170421">
+        <attvalues>
+          <attvalue for="0" value="-0.1973696353843434" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000154274" label="ENSG00000154274">
+        <attvalues>
+          <attvalue for="0" value="-0.12166803424718796" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000283178" label="ENSG00000283178">
+        <attvalues>
+          <attvalue for="0" value="-0.21588417529461262" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000182898" label="ENSG00000182898">
+        <attvalues>
+          <attvalue for="0" value="-0.10908017416842869" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000237445" label="ENSG00000237445">
+        <attvalues>
+          <attvalue for="0" value="0.10786442675510897" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000100867" label="ENSG00000100867">
+        <attvalues>
+          <attvalue for="0" value="-0.06210793722785697" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000184564" label="ENSG00000184564">
+        <attvalues>
+          <attvalue for="0" value="-0.2251830245176395" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000258815" label="ENSG00000258815">
+        <attvalues>
+          <attvalue for="0" value="0.1686078240122563" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000162105" label="ENSG00000162105">
+        <attvalues>
+          <attvalue for="0" value="-0.14338860382919677" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000100285" label="ENSG00000100285">
+        <attvalues>
+          <attvalue for="0" value="-0.6006104924913277" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000213088" label="ENSG00000213088">
+        <attvalues>
+          <attvalue for="0" value="-0.2785929727802566" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000165125" label="ENSG00000165125">
+        <attvalues>
+          <attvalue for="0" value="-0.1834994358641363" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000187527" label="ENSG00000187527">
+        <attvalues>
+          <attvalue for="0" value="-0.08451183567992976" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000144057" label="ENSG00000144057">
+        <attvalues>
+          <attvalue for="0" value="-0.30604600629048617" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000164093" label="ENSG00000164093">
+        <attvalues>
+          <attvalue for="0" value="-0.2737307913660058" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000258932" label="ENSG00000258932">
+        <attvalues>
+          <attvalue for="0" value="-0.0580843333228331" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000197565" label="ENSG00000197565">
+        <attvalues>
+          <attvalue for="0" value="-0.43338774590270945" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000277268" label="ENSG00000277268">
+        <attvalues>
+          <attvalue for="0" value="0.06835256681187303" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000251003" label="ENSG00000251003">
+        <attvalues>
+          <attvalue for="0" value="-0.02080907316811194" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000156219" label="ENSG00000156219">
+        <attvalues>
+          <attvalue for="0" value="-0.16125012464868907" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000232023" label="ENSG00000232023">
+        <attvalues>
+          <attvalue for="0" value="-0.24276252495296502" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000235097" label="ENSG00000235097">
+        <attvalues>
+          <attvalue for="0" value="-0.41195361965258254" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000101463" label="ENSG00000101463">
+        <attvalues>
+          <attvalue for="0" value="0.023628710720329855" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000174607" label="ENSG00000174607">
+        <attvalues>
+          <attvalue for="0" value="0.03143720505858304" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000189127" label="ENSG00000189127">
+        <attvalues>
+          <attvalue for="0" value="-0.16250993687826662" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000043355" label="ENSG00000043355">
+        <attvalues>
+          <attvalue for="0" value="0.03208031768377422" />
+        </attvalues>
+      </node>
+      <node id="ENSG00000203805" label="ENSG00000203805">
+        <attvalues>
+          <attvalue for="0" value="-0.0852789636005884" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="ENSG00000139800" target="ENSG00000277268" id="0" weight="0.7864254500193424">
+        <attvalues>
+          <attvalue for="1" value="0.17982220868245913" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000139800" target="ENSG00000043355" id="1" weight="0.8503142219036268">
+        <attvalues>
+          <attvalue for="1" value="0.1988660181114027" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000139800" target="ENSG00000237445" id="2" weight="0.7695484367906299">
+        <attvalues>
+          <attvalue for="1" value="0.23825925101184742" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000229876" target="ENSG00000174607" id="3" weight="0.7915704334819957">
+        <attvalues>
+          <attvalue for="1" value="-0.14650249011184835" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000126337" target="ENSG00000182898" id="4" weight="0.9051053809598657">
+        <attvalues>
+          <attvalue for="1" value="0.030779715416196618" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000166670" target="ENSG00000189127" id="5" weight="0.6964937062673229">
+        <attvalues>
+          <attvalue for="1" value="-0.20294251115719075" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000187957" target="ENSG00000165125" id="6" weight="0.7495311023788294">
+        <attvalues>
+          <attvalue for="1" value="-0.0015884817923870198" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000187957" target="ENSG00000100867" id="7" weight="0.7643825798661109">
+        <attvalues>
+          <attvalue for="1" value="-0.0560234269844444" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000185156" target="ENSG00000184564" id="8" weight="0.8997257247921638">
+        <attvalues>
+          <attvalue for="1" value="-0.15224817059715656" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000185156" target="ENSG00000162105" id="9" weight="0.8963001533983445">
+        <attvalues>
+          <attvalue for="1" value="0.010956767077221596" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000170421" target="ENSG00000184564" id="10" weight="0.8345606981333975">
+        <attvalues>
+          <attvalue for="1" value="-0.29811787843812243" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000170421" target="ENSG00000154274" id="11" weight="0.8561808167311974">
+        <attvalues>
+          <attvalue for="1" value="0.006570326210342703" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000154274" target="ENSG00000162105" id="12" weight="0.8698474525143658">
+        <attvalues>
+          <attvalue for="1" value="-0.6304416257776402" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000283178" target="ENSG00000251003" id="13" weight="0.6687784656434432">
+        <attvalues>
+          <attvalue for="1" value="-0.16685400923101112" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000283178" target="ENSG00000189127" id="14" weight="0.7370365710618114">
+        <attvalues>
+          <attvalue for="1" value="-0.1550381738509814" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000237445" target="ENSG00000043355" id="15" weight="0.7924564963551646">
+        <attvalues>
+          <attvalue for="1" value="0.15578199481137467" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000100867" target="ENSG00000187527" id="16" weight="0.7945535079698932">
+        <attvalues>
+          <attvalue for="1" value="-0.0686182071529351" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000100867" target="ENSG00000164093" id="17" weight="0.7439970074879422">
+        <attvalues>
+          <attvalue for="1" value="-0.16278479058254147" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000258815" target="ENSG00000232023" id="18" weight="0.5929734487969648">
+        <attvalues>
+          <attvalue for="1" value="0.09711056430549658" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000100285" target="ENSG00000197565" id="19" weight="0.6635048879752729">
+        <attvalues>
+          <attvalue for="1" value="-0.6771042918922805" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000213088" target="ENSG00000235097" id="20" weight="0.6843145427999291">
+        <attvalues>
+          <attvalue for="1" value="-0.5923164660509739" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000165125" target="ENSG00000187527" id="21" weight="0.8042441670718766">
+        <attvalues>
+          <attvalue for="1" value="0.010921620156214895" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000187527" target="ENSG00000164093" id="22" weight="0.7750462446768095">
+        <attvalues>
+          <attvalue for="1" value="-0.19647979663153325" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000144057" target="ENSG00000101463" id="23" weight="0.7750875979002443">
+        <attvalues>
+          <attvalue for="1" value="-0.14496874886912425" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000144057" target="ENSG00000203805" id="24" weight="0.7928064360604747">
+        <attvalues>
+          <attvalue for="1" value="-0.08652020083865142" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000258932" target="ENSG00000156219" id="25" weight="0.8681822282008299">
+        <attvalues>
+          <attvalue for="1" value="-0.008481316470890121" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000277268" target="ENSG00000189127" id="26" weight="0.6913397181099945">
+        <attvalues>
+          <attvalue for="1" value="-0.18860711609456038" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000251003" target="ENSG00000189127" id="27" weight="0.7471523132425245">
+        <attvalues>
+          <attvalue for="1" value="0.07995868673788031" />
+        </attvalues>
+      </edge>
+      <edge source="ENSG00000101463" target="ENSG00000203805" id="28" weight="0.7584838515152751">
+        <attvalues>
+          <attvalue for="1" value="0.1617639663285516" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
