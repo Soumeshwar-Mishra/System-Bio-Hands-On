@@ -1,0 +1,26 @@
+lncRNA,disease,PU_score,uncertainty_std,lncRNA_known_degree,lncRNA_train_degree
+CASC2,"Carcinoma, Non-Small-Cell Lung",0.9997,0.0009,28,20
+CASC2,Osteosarcoma,0.9987,0.0026,28,20
+SNHG7,"Carcinoma, Non-Small-Cell Lung",0.9981,0.0025,23,20
+TMPO-AS1,Squamous Cell Carcinoma of Head and Neck,0.9976,0.0027,20,19
+SNHG16,Ovarian Neoplasms,0.9971,0.002,30,26
+TMPO-AS1,"Carcinoma, Renal Cell",0.997,0.0031,20,19
+TUG1,Stomach Neoplasms,0.9969,0.0023,33,26
+TP73-AS1,Squamous Cell Carcinoma of Head and Neck,0.9968,0.0034,21,18
+FOXD2-AS1,"Carcinoma, Non-Small-Cell Lung",0.9967,0.0035,19,16
+LINC-ROR,"Carcinoma, Non-Small-Cell Lung",0.9963,0.004,13,13
+TUG1,Breast Neoplasms,0.9959,0.0035,33,26
+TUG1,pancreatic ductal adenocarcinoma,0.9959,0.003,33,26
+FOXD2-AS1,Lung Neoplasms,0.9959,0.0036,19,16
+NORAD,Colorectal Neoplasms,0.9958,0.0036,19,19
+SENCR,Alzheimer Disease,0.9954,0.0013,2,2
+HCG18,"Carcinoma, Non-Small-Cell Lung",0.9949,0.0034,11,9
+HULC,Colorectal Neoplasms,0.9947,0.0042,16,12
+ZFPM2-AS1,Stomach Neoplasms,0.9947,0.0061,12,11
+SNHG5,Pancreatic Neoplasms,0.9928,0.0065,22,19
+DLEU1,Melanoma,0.9926,0.0053,14,13
+SNHG7,Colorectal Neoplasms,0.9921,0.0071,23,20
+SNHG5,Stomach Neoplasms,0.9921,0.0071,22,19
+OIP5-AS1,Colorectal Neoplasms,0.9919,0.0058,30,21
+OIP5-AS1,Glioma,0.9919,0.0058,30,21
+FOXD2-AS1,Prostatic Neoplasms,0.9915,0.0061,19,16
