@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Data (large, downloadable from LncRNADisease v3.0)
+data/website_*.tsv
+data/website_*.csv
+data/*.npz
+data/*.npy
+
+# Results (regenerable from src/)
+results/*.pkl
+results/*.npz
+results/*.png
+results/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
